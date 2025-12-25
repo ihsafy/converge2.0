@@ -1,0 +1,53 @@
+/* ==============================
+   CONVERGE THEME CUSTOMIZATION
+   Change colors here to re-skin
+   the entire site
+   ============================== */
+
+:root {
+    /* Primary Brand Colors */
+    --primary: #6366f1;        /* Indigo */
+    --primary-dark: #4f46e5;
+    --accent: #22c55e;         /* Green accent */
+
+    /* Backgrounds */
+    --bg-main: #f8fafc;
+    --bg-card: #ffffff;
+
+    /* Text */
+    --text-main: #1f2937;
+    --text-muted: #6b7280;
+
+    /* UI */
+    --radius: 12px;
+    --shadow: 0 10px 25px rgba(0,0,0,0.08);
+    --transition: all 0.25s ease;
+}
+
+/* Utility classes */
+.card {
+    background: var(--bg-card);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 20px;
+}
+
+.btn {
+    background: var(--primary);
+    color: #ffffff;
+    padding: 10px 18px;
+    border-radius: var(--radius);
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.text-muted {
+    color: var(--text-muted);
+}

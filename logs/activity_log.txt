@@ -1,0 +1,151 @@
+
+---
+
+## 🧰 Technology Stack
+- Frontend: HTML, CSS, JavaScript
+- Backend: PHP
+- Database: MySQL
+- Server: Apache (XAMPP)
+
+---
+
+## 📁 Folder Structure
+[2025-12-23 20:41:13] Event removed: Safy by Super Admin
+[2025-12-23 21:11:47] BULK ADD: Alice (alice@uni.edu) via CSV
+[2025-12-23 21:11:47] BULK ADD: Bob (bob@uni.edu) via CSV
+[2025-12-23 21:11:47] BULK ADD: Carol (carol@uni.edu) via CSV
+[2025-12-23 22:46:22] Event removed: Safy by Super Admin
+[2025-12-23 22:49:13] Event removed: Technology & Innovation Expo 2025  ???? Event Description  The Technology & Innovation Expo 2025 brings together creative minds to present cutting-edg by Super Admin
+[2025-12-23 23:08:57] Event removed: Technology & Innovation Expo 2025 by Super Admin
+[2025-12-23 23:09:00] Event removed: Technology & Innovation Expo 2025 by Super Admin
+[2025-12-23 23:09:02] Event removed: Technology & Innovation Expo 2025 by Super Admin
+[2025-12-23 23:09:05] Event removed: Technology & Innovation Expo 2025 by Super Admin
+[2025-12-23 23:09:08] Event removed: Annual Science Fair 2025 by Super Admin
+[2025-12-23 23:23:59] CREATED: Iqbal Hossain Safy (abcde@gmail.com) ROLE: member_manager BY: Unknown Admin
+[2025-12-23 23:33:17] Bulk Import: 17 users added, 3 skipped by member_manager
+[2025-12-24 18:48:48] BULK ADD: Zayan Malik (zayan.m@outlook.com) via CSV
+[2025-12-24 18:48:48] BULK ADD: Lina Ahmed (lina.a@gmail.com) via CSV
+[2025-12-24 18:48:48] BULK ADD: Arjun Das (arjun.das@icloud.com) via CSV
+[2025-12-24 18:48:48] BULK ADD: Saira Banu (saira.b@edu.co) via CSV
+[2025-12-24 18:48:48] BULK ADD: Kevin Spacey (k.spacey@theatre.org) via CSV
+[2025-12-24 18:48:48] BULK ADD: Rohan Gupta (rohan.g@techcorp.net) via CSV
+[2025-12-24 18:48:48] BULK ADD: Maya Angelou (m.angelou@poetry.com) via CSV
+[2025-12-24 18:48:48] BULK ADD: Oscar Isaac (o.isaac@cinema.edu) via CSV
+[2025-12-24 18:48:48] BULK ADD: Priya Sharma (p.sharma@startup.in) via CSV
+[2025-12-24 18:48:48] BULK ADD: Leo Maxwell (leo.m@science.org) via CSV
+[2025-12-24 18:48:49] BULK ADD: Fiona Gallagher (fiona.g@southside.edu) via CSV
+[2025-12-24 18:48:49] BULK ADD: Ian Somerhalder (ian.s@mystic.com) via CSV
+[2025-12-24 18:48:49] BULK ADD: Zara Larsson (zara.l@music.se) via CSV
+[2025-12-24 18:48:49] BULK ADD: Miles Morales (m.morales@spider.net) via CSV
+[2025-12-24 18:48:49] BULK ADD: Gwen Stacy (gwen.s@multiverse.edu) via CSV
+[2025-12-24 18:48:49] BULK ADD: Arthur Morgan (a.morgan@west.com) via CSV
+[2025-12-24 18:48:49] BULK ADD: Diana Prince (diana.p@themyscira.org) via CSV
+[2025-12-24 18:48:49] BULK ADD: Clark Kent (c.kent@dailyplanet.com) via CSV
+[2025-12-24 18:48:49] BULK ADD: Bruce Wayne (b.wayne@waynecorp.com) via CSV
+[2025-12-24 18:48:49] BULK ADD: Barry Allen (b.allen@centralcity.edu) via CSV
+[2025-12-24 19:27:25] User removed: Scout OP (scoutop@gmail.com) Role=member by Super Admin
+[2025-12-24 19:27:54] CREATED: IH Safy (scoutoop@gmail.com) ROLE: event_manager BY: Unknown Admin
+[2025-12-24 19:28:12] BULK ADD: Elena Gilbert (elena.g@mystic.com) via CSV
+[2025-12-24 19:28:12] BULK ADD: Tony Stark (t.stark@starkind.com) via CSV
+[2025-12-24 19:28:12] BULK ADD: Natasha Romanoff (nat.r@shield.org) via CSV
+[2025-12-24 19:28:13] BULK ADD: Steve Rogers (s.rogers@brooklyn.edu) via CSV
+[2025-12-24 19:28:13] BULK ADD: Wanda Maximoff (wanda.m@westview.net) via CSV
+[2025-12-24 19:28:13] BULK ADD: Peter Parker (p.parker@midtown.edu) via CSV
+[2025-12-24 19:28:13] BULK ADD: Stephen Strange (dr.strange@sanctum.org) via CSV
+[2025-12-24 19:28:13] BULK ADD: Thor Odinson (thor.o@asgard.com) via CSV
+[2025-12-24 19:28:13] BULK ADD: Loki Laufeyson (loki.l@mischief.net) via CSV
+[2025-12-24 19:28:13] BULK ADD: Clint Barton (c.barton@arrows.com) via CSV
+[2025-12-24 19:28:13] BULK ADD: Carol Danvers (carol.d@airforce.mil) via CSV
+[2025-12-24 19:28:13] BULK ADD: T'Challa Udaku (tchalla@wakanda.gov) via CSV
+[2025-12-24 19:28:13] BULK ADD: Shuri Udaku (shuri@tech.wakanda) via CSV
+[2025-12-24 19:28:13] BULK ADD: Scott Lang (s.lang@pymtech.com) via CSV
+[2025-12-24 19:28:14] BULK ADD: Hope Van Dyne (hope.v@pym.org) via CSV
+[2025-12-24 19:28:14] BULK ADD: Sam Wilson (sam.w@falcon.net) via CSV
+[2025-12-24 19:28:14] BULK ADD: Bucky Barnes (b.barnes@winter.com) via CSV
+[2025-12-24 19:28:14] BULK ADD: Nick Fury (n.fury@shield.gov) via CSV
+[2025-12-24 19:28:14] BULK ADD: Maria Hill (m.hill@shield.net) via CSV
+[2025-12-24 19:28:14] BULK ADD: Phil Coulson (p.coulson@tahiti.com) via CSV
+[2025-12-24 19:28:14] BULK ADD: Daisy Johnson (skye@quake.net) via CSV
+[2025-12-24 19:28:14] BULK ADD: Fitz Simons (fitz@science.shield) via CSV
+[2025-12-24 19:28:14] BULK ADD: Jemma Simmons (jemma@bio.shield) via CSV
+[2025-12-24 19:28:14] BULK ADD: Matt Murdock (m.murdock@nelsonmurdock.com) via CSV
+[2025-12-24 19:28:15] BULK ADD: Foggy Nelson (f.nelson@law.edu) via CSV
+[2025-12-24 19:28:15] BULK ADD: Karen Page (k.page@bulletin.news) via CSV
+[2025-12-24 19:28:15] BULK ADD: Jessica Jones (j.jones@alias.com) via CSV
+[2025-12-24 19:28:15] BULK ADD: Luke Cage (luke.c@harlem.org) via CSV
+[2025-12-24 19:28:15] BULK ADD: Danny Rand (d.rand@randcorp.com) via CSV
+[2025-12-24 19:28:15] BULK ADD: Frank Castle (f.castle@punisher.net) via CSV
+[2025-12-24 19:39:07] User removed: Scout OOP (scoutop24@gmail.com) Role=member by Super Admin
+[2025-12-24 19:39:11] User removed: Karen Page (k.page@bulletin.news) Role=event_manager by Super Admin
+[2025-12-24 19:40:55] CREATED: IH Safy (scoutop234@gmail.com) ROLE: event_manager BY: Unknown Admin
+[2025-12-24 19:41:06] BULK ADD: Karen Page (k.page@bulletin.news) via CSV
+[2025-12-24 19:41:06] BULK ADD: Bruce Banner (b.banner@gamma.edu) via CSV
+[2025-12-24 19:41:07] BULK ADD: Jean Grey (j.grey@xavier.edu) via CSV
+[2025-12-24 19:41:07] BULK ADD: Scott Summers (cyclops@xavier.edu) via CSV
+[2025-12-24 19:41:07] BULK ADD: Logan Howlett (wolverine@weaponx.ca) via CSV
+[2025-12-24 19:41:07] BULK ADD: Charles Xavier (professor.x@cerebro.org) via CSV
+[2025-12-24 19:41:07] BULK ADD: Erik Lehnsherr (magneto@genosha.gov) via CSV
+[2025-12-24 19:41:07] BULK ADD: Oroonoro Munroe (storm@weather.net) via CSV
+[2025-12-24 19:41:07] BULK ADD: Peter Maximoff (quicksilver@speed.com) via CSV
+[2025-12-24 19:41:07] BULK ADD: Reed Richards (mr.fantastic@baxter.org) via CSV
+[2025-12-24 19:41:07] BULK ADD: Susan Storm (s.storm@baxter.org) via CSV
+[2025-12-24 19:41:07] BULK ADD: Johnny Storm (human.torch@baxter.org) via CSV
+[2025-12-24 19:41:07] BULK ADD: Ben Grimm (the.thing@yancy.st) via CSV
+[2025-12-24 19:41:07] BULK ADD: Barry Allen (b.allen@centralcity.pd) via CSV
+[2025-12-24 19:41:07] BULK ADD: Iris West (i.west@citizen.com) via CSV
+[2025-12-24 19:41:08] BULK ADD: Cisco Ramon (vibe@star.labs) via CSV
+[2025-12-24 19:41:08] BULK ADD: Caitlin Snow (c.snow@star.labs) via CSV
+[2025-12-24 19:41:08] BULK ADD: Oliver Queen (o.queen@queencon.com) via CSV
+[2025-12-24 19:41:08] BULK ADD: Felicity Smoak (f.smoak@overwatch.net) via CSV
+[2025-12-24 19:41:08] BULK ADD: John Diggle (j.diggle@argus.gov) via CSV
+[2025-12-24 19:41:08] BULK ADD: Arthur Curry (aquaman@atlantis.gov) via CSV
+[2025-12-24 19:41:08] BULK ADD: Diana Prince (d.prince@louvre.fr) via CSV
+[2025-12-24 19:41:08] BULK ADD: Bruce Wayne (b.wayne@wayneent.com) via CSV
+[2025-12-24 19:41:08] BULK ADD: Dick Grayson (d.grayson@bludhaven.pd) via CSV
+[2025-12-24 19:41:08] BULK ADD: Barbara Gordon (oracle@burnside.edu) via CSV
+[2025-12-24 19:41:08] BULK ADD: Alfred Pennyworth (alfred.p@manor.com) via CSV
+[2025-12-24 19:41:08] BULK ADD: Kara Danvers (kara.zorel@catco.com) via CSV
+[2025-12-24 19:41:08] BULK ADD: Alex Danvers (a.danvers@deo.gov) via CSV
+[2025-12-24 19:41:09] BULK ADD: J'onn J'onzz (martian.man@deo.gov) via CSV
+[2025-12-24 19:41:09] BULK ADD: Hal Jordan (h.jordan@ferrisair.com) via CSV
+[2025-12-24 19:41:09] BULK ADD: Victor Stone (cyborg@star.org) via CSV
+[2025-12-24 19:51:11] Event removed: PUBG by Super Admin
+[2025-12-24 19:54:32] User removed: J'onn J'onzz (martian.man@deo.gov) Role=member_manager by Super Admin
+[2025-12-24 19:55:46] CREATED: IH Safy op (ihsafyoop@gmail.com) ROLE: member_manager BY: Unknown Admin
+[2025-12-24 19:56:02] BULK ADD: Harry Potter (h.potter@hogwarts.edu) via CSV
+[2025-12-24 19:56:02] BULK ADD: Hermione Granger (h.granger@ministry.gov) via CSV
+[2025-12-24 19:56:02] BULK ADD: Ron Weasley (r.weasley@wizardwheezes.com) via CSV
+[2025-12-24 19:56:02] BULK ADD: Walter White (w.white@chemistry.edu) via CSV
+[2025-12-24 19:56:02] BULK ADD: Jesse Pinkman (j.pinkman@albuquerque.net) via CSV
+[2025-12-24 19:56:03] BULK ADD: Sherlock Holmes (s.holmes@bakerst.uk) via CSV
+[2025-12-24 19:56:03] BULK ADD: John Watson (j.watson@medical.uk) via CSV
+[2025-12-24 19:56:03] BULK ADD: Katniss Everdeen (k.everdeen@panem.org) via CSV
+[2025-12-24 19:56:03] BULK ADD: Peeta Mellark (p.mellark@bakery.com) via CSV
+[2025-12-24 19:56:03] BULK ADD: Jon Snow (j.snow@winterfell.org) via CSV
+[2025-12-24 19:56:16] User removed: Sherlock Holmes (s.holmes@bakerst.uk) Role=member by Super Admin
+[2025-12-24 19:56:19] User removed: Hermione Granger (h.granger@ministry.gov) Role=member_manager by Super Admin
+[2025-12-24 19:57:26] Event removed: PUBG  2.0 by Super Admin
+[2025-12-24 19:59:34] User removed: John Watson (j.watson@medical.uk) Role=member by Super Admin
+[2025-12-24 19:59:37] User removed: Katniss Everdeen (k.everdeen@panem.org) Role=member by Super Admin
+[2025-12-24 19:59:47] Event removed: PUNG Campus Event by Super Admin
+[2025-12-24 20:00:44] CREATED: IH Safy oop_1 (100oop@gmail.com) ROLE: super_admin BY: Unknown Admin
+[2025-12-24 20:01:00] BULK ADD: Anakin Skywalker (a.skywalker@jedi.org) via CSV
+[2025-12-24 20:01:00] BULK ADD: Obi-Wan Kenobi (ben.kenobi@tatooine.com) via CSV
+[2025-12-24 20:01:00] BULK ADD: Padme Amidala (p.amidala@naboo.gov) via CSV
+[2025-12-24 20:01:01] BULK ADD: Ahsoka Tano (a.tano@fulcrum.net) via CSV
+[2025-12-24 20:01:01] BULK ADD: Mace Windu (m.windu@purple.org) via CSV
+[2025-12-24 20:01:01] BULK ADD: Master Yoda (yoda@dagobah.edu) via CSV
+[2025-12-24 20:01:01] BULK ADD: Frodo Baggins (f.baggins@shire.com) via CSV
+[2025-12-24 20:01:01] BULK ADD: Samwise Gamgee (s.gamgee@garden.net) via CSV
+[2025-12-24 20:01:01] BULK ADD: Aragorn Elessar (aragorn@gondor.gov) via CSV
+[2025-12-24 20:01:01] BULK ADD: Legolas Greenleaf (legolas@mirkwood.elf) via CSV
+[2025-12-24 20:01:01] BULK ADD: Gandalf Grey (gandalf@wizard.net) via CSV
+[2025-12-24 20:01:26] Event removed: EWU PUBG Gaming Fast by Super Admin
+[2025-12-24 20:04:28] Bulk Import: 10 users added, 0 skipped by member_manager
+[2025-12-24 20:04:39] Member removed: Rick Grimes (r.grimes@alexandria.org) by member_manager
+[2025-12-24 20:04:42] Member removed: Daryl Dixon (daryl.d@crossbow.net) by member_manager
+[2025-12-24 20:06:10] Member added: Super Man (superman@gmail.com) by member_manager
+[2025-12-24 20:06:19] Bulk Import: 2 users added, 8 skipped by member_manager
+[2025-12-24 20:08:24] Member removed: Rick Grimes (r.grimes@alexandria.org) by member_manager
+[2025-12-24 20:08:50] Member added: IH Safy_23 (ihsafy23@gmail.com) by member_manager
+[2025-12-24 20:08:59] Bulk Import: 10 users added, 0 skipped by member_manager
